@@ -1,0 +1,25 @@
+
+import pandas as pd
+import numpy as np
+import matplotlib
+import seaborn as sns
+import sklearn
+import xgboost
+import shap
+import plotly
+import joblib
+
+print("================================")
+print("FINTECH AI PROJECT")
+print("================================")
+
+print("Pandas:", pd.__version__)
+print("NumPy:", np.__version__)
+print("Matplotlib:", matplotlib.__version__)
+print("Seaborn:", sns.__version__)
+print("Scikit-learn:", sklearn.__version__)
+print("XGBoost:", xgboost.__version__)
+print("SHAP:", shap.__version__)
+print("Plotly:", plotly.__version__)
+
+print("\nAll libraries installed successfully!")
